@@ -1,2 +1,0 @@
-const __vite__mapDeps=(i,m=__vite__mapDeps,d=(m.f||(m.f=["assets/backend-supabase-DH3WO4cS.js","assets/supabase-CL0G-a3I.js","assets/museum-config-C2-xtXH8.js","assets/blob-store-pRqroY5h.js","assets/idb-Dbd_7OVl.js"])))=>i.map(i=>d[i]);
-import{_ as a}from"./index-CWvy2FVD.js";const o="https://hfzpmxwcoqqlsbutkebz.supabase.co",_="sb_publishable_JxxeLNy46uMMSz9X0oewAA_j2N868B1";let e;function s(){return e||(e=a(()=>import("./backend-supabase-DH3WO4cS.js"),__vite__mapDeps([0,1,2,3,4])).then(t=>t.createSupabaseBackend(o,_)))}export{s as g};
