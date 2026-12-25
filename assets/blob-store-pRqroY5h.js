@@ -1,0 +1,1 @@
+import{i as t}from"./idb-Dbd_7OVl.js";async function c({blob:a,hash:r,ext:e}){return await t.set("blobs",r,{blob:a,ext:e}),"local:"+r}const o=a=>t.get("blobs",a);async function s(a){const r=await o(a);if(!r)throw new Error("Görsel bu tarayıcıda bulunamadı");return{url:URL.createObjectURL(r.blob),temporary:!0}}export{o as g,s as l,c as s};
